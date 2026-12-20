@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# tinyasr va modellar (alohida yuklab olinadi)
+tinyasr/
+target/
+models/
+*.gz
+*.tzf
+*.onnx
+*.tpar
+*.dll
+
+# Tizim fayllari
+.DS_Store
+Thumbs.db
